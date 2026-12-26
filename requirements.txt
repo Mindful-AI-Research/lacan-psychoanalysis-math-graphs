@@ -37,7 +37,7 @@ beautifulsoup4==4.15.0
 requests==2.33.0
 
 # Database Libraries:
-sqlalchemy==2.0.48
+sqlalchemy==2.1.10
 psycopg2-binary==2.9.11
 
 # Jupyter Notebook Libraries:
