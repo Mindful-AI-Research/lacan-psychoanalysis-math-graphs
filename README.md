@@ -7,7 +7,7 @@
 <br><br>
 
 
-# <p align="center"> 𝚿 [Lacan’s Graph of Desire]() ⚤ [Mathematical Formalization \& Computational Psychoanalysis]() 𝛷  
+# <p align="center"> 𝚿 Lacan’s Graph of Desire ⚤ Mathematical Formalization \& Computational Psychoanalysis 𝛷
 
 <br><br>
 
@@ -17,7 +17,7 @@
 <br><br><br>
 
 
-## [Contributors]()
+## Contributors
 
 <br>
 
@@ -44,7 +44,7 @@
 > [!IMPORTANT]
 >
 >
-> * Part of this project’s results will be presented by [**Dr. André Iório**](https://www.linkedin.com/in/andre-iorio-40721b170/) at The [**Summit IEIA**](https://www.summitieia.com/) — the [*Leading International Event*]() on [*Emotional Intelligence & Artificial Intelligence*]().
+> * Part of this project’s results will be presented by [**Dr. André Iório**](https://www.linkedin.com/in/andre-iorio-40721b170/) at The [**Summit IEIA**](https://www.summitieia.com/) — the *Leading International Event* on *Emotional Intelligence & Artificial Intelligence*.
 >
 > <br>
 
@@ -66,13 +66,13 @@ https://github.com/user-attachments/assets/7380e439-6547-400b-8ef1-d03d2f9bf2e0
 > [!TIP]
 >
 >  
->  #### 🎧 Lectures on Lacan — [ ***Seminar XXI: Les non-dupes errent***]()
+>  #### 🎧 Lectures on Lacan —  ***Seminar XXI: Les non-dupes errent***
 >
 >
->  #### by [**Prof. Dr. Samuel McCormick**]()
+>  #### by **Prof. Dr. Samuel McCormick**
 >
 > 
->   ##### [*“The non-duped err”*]() — Lacan’s cryptic play on words explores how those who believe themselves [**not fooled by symbolic structures**]() are, in fact, [**most caught within them**]().
+>   ##### *“The non-duped err”* — Lacan’s cryptic play on words explores how those who believe themselves **not fooled by symbolic structures** are, in fact, **most caught within them**.
 >
 > <br>
 > 
@@ -107,86 +107,86 @@ https://github.com/user-attachments/assets/7380e439-6547-400b-8ef1-d03d2f9bf2e0
 
 - [Overview](#overview)
 - [Introduction](#introduction)
-- [What’s Inside](#what’sinside)
-- [Background on Lacan and Computational Psychoanalysis]()
+- [What’s Inside](#whats-inside)
+- [Background on Lacan and Computational Psychoanalysis](#background-on-lacan-and-computational-psychoanalysis)
 - [Key Concepts](#key-concepts)
 - [Recent Computational Formalization](#recent-computational-formalization)
 - [Repository Structure](#repository-structure)
 - [Installation](#installation)
 - [Usage and Examples](#usage-and-examples)
-- [Visualization of Lacanian Concepts Using Python]()
+- [Visualization of Lacanian Concepts Using Python](#visualization-of-lacanian-concepts-using-python)
 - [Limits of Formalization: Gödel \& Lacan](#limits-of-formalization-g%C3%B6dels-incompleteness-theorems-and-lacanian-theory)
-- [Lacan’s Graph of Desire: A Comprehensive Visual Guide]()
-- [Lacan and the Möbius Strip - Topology, Psychoanalysis, and Representation]()
-- [Lacan’s Topological Figures Beyond the Möbius - TORUS]()
-- [Acknowledgment](#acknowledment)
-- [Resources and References]()
+- [Lacan’s Graph of Desire: A Comprehensive Visual Guide](#lacans-graph-of-desire-a-comprehensive-visual-guide)
+- [Lacan and the Möbius Strip - Topology, Psychoanalysis, and Representation](#lacan-and-the-m%C3%B6bius-strip-topology-psychoanalysis-and-representation)
+- [Lacan’s Topological Figures Beyond the Möbius - TORUS](#lacans-topological-figures-beyond-the-m%C3%B6bius-strip)
+- [Acknowledgment](#acknowledgment)
+- [Resources and References](#resources-and-references)
 - [Contributing](#contributing)
-- [Let the data flow... Ping Me !]()
-- [License](#license)
+- [Let the data flow... Ping Me !](#contact-and-support)
+- [License](LICENSE.md)
 
 <br><br>
 
-## [Overview]()
+## Overview
 
-This repository offers a deep exploration of [**Jacques Lacan’s psychoanalytic theory**](), focusing on the [**Graph of Desire**]() and associated [*mathemes*]() formal symbolic and topological representations of unconscious subjectivity and desire.
+This repository offers a deep exploration of **Jacques Lacan’s psychoanalytic theory**, focusing on the **Graph of Desire** and associated *mathemes* formal symbolic and topological representations of unconscious subjectivity and desire.
 
-By linking psychoanalysis with symbolic mathematics and computational frameworks such as the [**Free Energy Principle (FEP)**](), this project bridges psychoanalysis, linguistics, cognitive science, and [**Humanistic AI**]().
-
-
-<br><br>
-
-
-## [Introduction]()
-
-[Jacques Lacan’s](), [ **Graph of Desire**]() (French: *graphe du désir*) is a central conceptual tool in his psychoanalytic theory. It is a **topological model** that graphically represents the intricate structure of human desire and subjectivity as mediated by language and the Symbolic Other . Developed across his seminars, notably in [*Les formations de l'inconscient* (1957-58)]() and [*The Subversion of the Subject and the Dialectic of Desire* (1960)](), the graph illustrates the "logical moments" of the speaking subject's formation, rather than a chronological development .
-
+By linking psychoanalysis with symbolic mathematics and computational frameworks such as the **Free Energy Principle (FEP)**, this project bridges psychoanalysis, linguistics, cognitive science, and **Humanistic AI**.
 
 
 <br><br>
 
-## [What’s Inside]()
+
+## Introduction
+
+Jacques Lacan’s,  **Graph of Desire** (French: *graphe du désir*) is a central conceptual tool in his psychoanalytic theory. It is a **topological model** that graphically represents the intricate structure of human desire and subjectivity as mediated by language and the Symbolic Other . Developed across his seminars, notably in *Les formations de l'inconscient* (1957-58) and *The Subversion of the Subject and the Dialectic of Desire* (1960), the graph illustrates the "logical moments" of the speaking subject's formation, rather than a chronological development .
 
 
-   - [**LaTeX/TikZ visualizations**]() of Lacan’s key graphs, including the Graph of Desire, with elements such as the [barred subject]()  ($\bar{\textdollar}$) , [Other]() ($A$), and [objet petit]() ($a$).
 
-   - [**Python Jupyter Notebooks**]() - simulating Lacan-inspired dynamics using:
+<br><br>
 
-   - [**NetworkX**]() - graph nodes and edges visualization
+## What’s Inside
 
-   - [**Matplotlib**]() - plotting the vector of desire (horseshoe curve)
 
-   - [**SymPy**]() - symbolic logic to express Lacan’s sexuation mathemes
+   - **LaTeX/TikZ visualizations** of Lacan’s key graphs, including the Graph of Desire, with elements such as the barred subject  ($\bar{\textdollar}$) , Other ($A$), and objet petit ($a$).
+
+   - [**Python Jupyter Notebook**](Grapgh-Code/lacan-graph.ipynb) - visualizing the graph and illustrating symbolic expressions using:
+
+   - **NetworkX** - graph nodes and edges visualization
+
+   - **Matplotlib** - plotting the vector of desire (horseshoe curve)
+
+   - **SymPy** - symbolic logic to express Lacan’s sexuation mathemes
 
 
 <br>
 
 
-### - [Theoretical discussions on]():
+### - Theoretical discussions on:
 
 <br>
 
-[-]() Alienation, truth, and transference
+- Alienation, truth, and transference
 
-[-]() Embodiment and unconscious material formalization
+- Embodiment and unconscious material formalization
 
-[-]() Relationships between Lacanian theory and computational neuroscience
+- Relationships between Lacanian theory and computational neuroscience
 
-[-]() Latest research insights formalizing Lacan’s psychoanalysis with the **Free Energy Principle** approach:
+- Latest research insights formalizing Lacan’s psychoanalysis with the **Free Energy Principle** approach:
 
-[-]() Modeling the **Real, Symbolic, Imaginary (RSI)** triad as autonomous, interacting units minimizing free energy
+- Modeling the **Real, Symbolic, Imaginary (RSI)** triad as autonomous, interacting units minimizing free energy
 
-[-]() Formalizing **desire** as dyadic synchronization of symbolic orders
+- Formalizing **desire** as dyadic synchronization of symbolic orders
 
-[-]() Modeling **the Other** as an emergent triadic collective dynamic
+- Modeling **the Other** as an emergent triadic collective dynamic
 
-[-]() Educational and research resources for linguists, psychoanalysts, AI researchers, and Humanistic AI data scientists.
+- Educational and research resources for linguists, psychoanalysts, AI researchers, and Humanistic AI data scientists.
 
 
 <br><br>
 
 
-## [Background on Lacan and Computational Psychoanalysis]()
+## Background on Lacan and Computational Psychoanalysis
 
 <br>
 
@@ -195,15 +195,15 @@ By linking psychoanalysis with symbolic mathematics and computational frameworks
 
 <br>
 
-- The [**signifying chain**]()  ($S \to S'$), representing linguistic structure
+- The **signifying chain**  ($S \to S'$), representing linguistic structure
 
-- The [**vector of desire**](), a horseshoe-shaped curve intersecting the chain
+- The **vector of desire**, a horseshoe-shaped curve intersecting the chain
 
-- The [**barred subject**]()  ($\bar{\textdollar}$) , or the divided self mediated by language
+- The **barred subject**  ($\bar{\textdollar}$) , or the divided self mediated by language
 
-- The [**Other**]()  ($A$), symbolic authority shaping subject formation
+- The **Other**  ($A$), symbolic authority shaping subject formation
 
-- The [**objet petit a**]()  ($a$), the elusive cause of desire perpetually sought
+- The **objet petit a**  ($a$), the elusive cause of desire perpetually sought
 
 
 <br>
@@ -212,11 +212,11 @@ By linking psychoanalysis with symbolic mathematics and computational frameworks
 
 <br>
 
-### [This formalization reveals]():
+### This formalization reveals:
 
-- Desire as [**generalized synchronization**]() between subjects’ symbolic orders
+- Desire as **generalized synchronization** between subjects’ symbolic orders
 
-- The [**incompleteness and instability of the Other**](), aligning with Lacan’s maxim “the Other does not exist”
+- The **incompleteness and instability of the Other**, aligning with Lacan’s maxim “the Other does not exist”
 
 - How intersubjectivity and unconscious drives can be simulated as dynamical systems
 
@@ -224,67 +224,67 @@ By linking psychoanalysis with symbolic mathematics and computational frameworks
 <br><br>
 
 
-## [Key Concepts]()
+## Key Concepts
 
-- [**Graph of Desire:**]() A structure showing how unconscious desire traverses and is shaped by language (the signifying chain), symbolic law (the Other), and internal division (the barred subject).
+- **Graph of Desire:** A structure showing how unconscious desire traverses and is shaped by language (the signifying chain), symbolic law (the Other), and internal division (the barred subject).
 
-- [**Mathemes:**]() Lacan’s formal logic of key psychoanalytic notions, like sexuation, subjectivity, and the structure of desire.
+- **Mathemes:** Lacan’s formal logic of key psychoanalytic notions, like sexuation, subjectivity, and the structure of desire.
 
-- [**Symbolic Formalization:**]() Use of logic, topology, and graph theory to model the dynamics of the unconscious.
+- **Symbolic Formalization:** Use of logic, topology, and graph theory to model the dynamics of the unconscious.
 
 <br>
 
 
-## [Recent Computational Formalization]()
+## Recent Computational Formalization
 
 A recent study ([Heins et al., 2025](https://doi.org/10.3389/fpsyg.2025.1574650)) **formalizes Lacanian psychoanalysis using the Free Energy Principle (FEP)**, providing computational simulations embodying concepts such as desire, the Other, and their dynamic relations.
 
 <br>
 
-### ⚡️ [Highlights]()
+### ⚡️ Highlights
 
 <br>
 
-- Models the [Real](), [Symbolic](), and [Imaginary (RSI)]() orders as interacting autonomous systems minimizing free energy.
+- Models the Real, Symbolic, and Imaginary (RSI) orders as interacting autonomous systems minimizing free energy.
 
-- Simulates structures like the [**Borromean knot**](), [**dyadic synchronization**]() (desire as metaphorical convergence), and [**triadic collective behaviors**]() (the Other as emergent).
+- Simulates structures like the **Borromean knot**, **dyadic synchronization** (desire as metaphorical convergence), and **triadic collective behaviors** (the Other as emergent).
 
-- Demonstrates that the subject’s desire is ultimately the [*desire of the Other*](), and that [*“the Other does not exist”*](); mirroring [**Gödelian incompleteness**]().
-
-<br>
-
-> ***This work connects psychoanalysis, computational neuroscience, and [Humanistic AI](), supporting the rigorous modeling of subjectivity and unconscious processes.***
+- Demonstrates that the subject’s desire is ultimately the *desire of the Other*, and that *“the Other does not exist”*; mirroring **Gödelian incompleteness**.
 
 <br>
 
-## [Repository Structure]()
+> ***This work connects psychoanalysis, computational neuroscience, and Humanistic AI, supporting the rigorous modeling of subjectivity and unconscious processes.***
 
 <br>
 
-| [Path]() | [Contents]() |
+## Repository Structure
+
+<br>
+
+| Path | Contents |
 | :-- | :-- |
-| `/latex/` | LaTeX/TikZ code for Lacanian graphs |
-| `/notebooks/` | Jupyter Notebooks for visualization and math |
-| `/python/` | Python scripts for simulation |
-| `/references/` | Papers and psychoanalytic bibliography |
+| [`Grapgh-Code/`](Grapgh-Code/) | Jupyter notebook for graph visualization and symbolic expressions |
+| [`Graphs-Plot/`](Graphs-Plot/) | Graph of Desire images |
+| [`Art/`](Art/) | Topological illustrations |
+| [References](#resources-and-references) | Bibliography and research links |
 
 
 <br>
 
-## [Installation]()
+## Installation
 
 <br>
 
-[1](). Install Python 3.8+ (Anaconda recommended).
+1. Install Python 3.8+ (Anaconda recommended).
 
-[2](). Install dependencies:
+2. Install dependencies:
 
 ```bash
 # Installation of required libraries
 %pip install networkx sympy matplotlib numpy
 ```
 
-[3](). Launch Jupyter Lab or Notebook:
+3. Launch Jupyter Lab or Notebook:
 
 ```bash
 jupyter lab
@@ -292,12 +292,12 @@ jupyter lab
 
 <br>
 
-[4](). Launch Jupyter and open the notebooks.
+4. Launch Jupyter and open the notebooks.
 
 
 <br>
 
-## [Usage and Examples]()
+## Usage and Examples
 
 <br>
 
@@ -306,7 +306,7 @@ jupyter lab
 <br>
 
 
-### [Visualizing Lacan’s Graph of Desire]()
+### Visualizing Lacan’s Graph of Desire
 
 - Directed graph of key Lacanian nodes and symbolic edges
 - Horseshoe-shaped vector of desire intersecting the signifying chain
@@ -315,21 +315,21 @@ jupyter lab
 <br>
 
 
-### [Symbolic Formalization]()
+### Symbolic Formalization
 
 - Logical symbolic formulas representing Lacan’s sexuation mathemes, e.g.:
     
-    - [Masculine sexuation](): $\forall x \neg \Phi(x)$
-    - [Feminine sexuation](): $\neg \exists x \neg \Phi(x)$
+    - Masculine sexuation: $\forall x \neg \Phi(x)$
+    - Feminine sexuation: $\neg \exists x \neg \Phi(x)$
 
 
 <br>
 
 
-### [Computational Psychoanalytic Modeling]()
+### Computational Psychoanalytic Modeling
 
-   [-]() Simulation scripts demonstrating basic dynamics inspired by Lacanian theory and FEP
-   [-]() Potential to extend with interactive widgets or agent-based models for deeper research
+   - Simulation scripts demonstrating basic dynamics inspired by Lacanian theory and FEP
+   - Potential to extend with interactive widgets or agent-based models for deeper research
 
 
 
@@ -337,25 +337,25 @@ jupyter lab
 
 
 
-## [Visualization of Lacanian Concepts Using Python]()
+## Visualization of Lacanian Concepts Using Python
 
 This section includes visualizations and symbolic computations of key Lacanian concepts: the [graph of desire}(), the [horseshoe curve}() (vector of desire), and [sexuation mathemes}().
 
 <br>
 
 
-### [Features]()
+### Features
 
-- [**Graph visualization**](): Using NetworkX and Matplotlib to plot key Lacanian nodes (barred subject, the Other, etc.) and edges (signifying chain, vector of desire).
+- **Graph visualization**: Using NetworkX and Matplotlib to plot key Lacanian nodes (barred subject, the Other, etc.) and edges (signifying chain, vector of desire).
 
-- [**Horseshoe curve**](): Plotting the iconic vector of desire intersecting the signifying chain.
+- **Horseshoe curve**: Plotting the iconic vector of desire intersecting the signifying chain.
 
-- [**Mathemes with SymPy**](): Generating and printing symbolic formulas, such as Lacan's sexuation mathemes (masculine and feminine formulas).
+- **Mathemes with SymPy**: Generating and printing symbolic formulas, such as Lacan's sexuation mathemes (masculine and feminine formulas).
 
 
 <br><br>
 
-### 1. [Graph of Desire Visualization]()
+### 1. Graph of Desire Visualization
 
 <br>
 
@@ -411,29 +411,29 @@ nx.draw
 <br><br>
 
 
-> ### [Explanation for Image Placement (Graph of Desire)]()
+> ### Explanation for Image Placement (Graph of Desire)
 
 
 <br><br>
 
  
- This graph  depicts a simplified model of Lacan’s [*Graph of Desire*](), illustrating key structural relations in psychoanalysis:
+ This graph  depicts a simplified model of Lacan’s *Graph of Desire*, illustrating key structural relations in psychoanalysis:
 
  <br>
 
-- The [**horizontal line** represents the **signifying chain**](), the unfolding of linguistic meaning through signifiers from the subject ($S$) to the barred subject ($S'$), who is divided by language and unconscious processes.
+- The **horizontal line** represents the **signifying chain**, the unfolding of linguistic meaning through signifiers from the subject ($S$) to the barred subject ($S'$), who is divided by language and unconscious processes.
 
  <br>
 
-- The [**curved vectors**]() from the barred Other, $\bar{\textdollar}$, toward desire ($d$) and the Other ($A$)) represent the [**vector of desire**](), the dynamic movement of the subject’s desire mediated by the symbolic Other.
+- The **curved vectors** from the barred Other, $\bar{\textdollar}$, toward desire ($d$) and the Other ($A$)) represent the **vector of desire**, the dynamic movement of the subject’s desire mediated by the symbolic Other.
 
  <br>
 
-- The [**barred subject**]() (the split Other) $\bar{\textdollar}$ symbolizes the subject split by the unconscious and language, emphasizing that subjectivity is never unified but always marked by a lack or division.
+- The **barred subject** (the split Other) $\bar{\textdollar}$ symbolizes the subject split by the unconscious and language, emphasizing that subjectivity is never unified but always marked by a lack or division.
 
  <br>
  
-- This visualization captures how [desire and language are intertwined](): the subject’s desire is not autonomous but [arises]() in relation to the [Other’s symbolic]() position.
+- This visualization captures how desire and language are intertwined: the subject’s desire is not autonomous but arises in relation to the Other’s symbolic position.
 
 
 
@@ -441,7 +441,7 @@ nx.draw
 <br><br>
 
 
-### 2. [Horseshoe Curve — Vector of Desire and Signifying Chain]()
+### 2. Horseshoe Curve — Vector of Desire and Signifying Chain
 
 
 <br>
@@ -488,18 +488,18 @@ plt.show()
 
 <br>
 
-This plot visualizes [*Lacan’s Graph of Desire*](), showing the interaction between two fundamental elements:
+This plot visualizes *Lacan’s Graph of Desire*, showing the interaction between two fundamental elements:
 
 <br>
 
 
-- The [**blue horizontal line**]() represents the **signifying chain**, the sequential unfolding of linguistic signifiers that constructs meaning in language over time.
+- The **blue horizontal line** represents the **signifying chain**, the sequential unfolding of linguistic signifiers that constructs meaning in language over time.
 
-- The [**red curved "horseshoe" line**]() depicts the [**vector of desire**](), a non-linear, metaphorical trajectory that crosses and intersects the signifying chain, embodying the dynamic nature of desire.
+- The **red curved "horseshoe" line** depicts the **vector of desire**, a non-linear, metaphorical trajectory that crosses and intersects the signifying chain, embodying the dynamic nature of desire.
 
 - Key points on the plot, such as **$A$ (the Other)** and **$d$ (desire)**, mark places where desire confronts and engages with the symbolic structure of language.
 
-- The [**barred Other**]() $\left(\text{the split Other }\bar{\textdollar}\right)$  , positioned above symbolizes the split or divided nature of the Other as related to the subject.
+- The **barred Other** $\left(\text{the split Other }\bar{\textdollar}\right)$  , positioned above symbolizes the split or divided nature of the Other as related to the subject.
 
 
   
@@ -510,7 +510,7 @@ This visual representation clarifies how, within Lacanian theory, desire is not 
 <br><br>
 
 
-### 3. [Symbolic Mathemes with SymPy]()
+### 3. Symbolic Mathemes with SymPy
 
 <br>
 
@@ -535,7 +535,7 @@ print(f"Not Phi(x): {Not(Phi(x))}")
 
 <br>
 
-###  [The Output]() from the Code
+###  The Output from the Code
 
 <br>
 
@@ -554,12 +554,12 @@ Not Phi(x): Not(Phi(x))
 
 <br>
 
-This output provides symbolic representations of [Lacan’s]() well-known [*sexuation formulas*]() in formal logical notation:
+This output provides symbolic representations of Lacan’s well-known *sexuation formulas* in formal logical notation:
 
 
 <br><br><br>
 
-### <p align="center">  ♂︎  [**The Masculine Formula**]()
+### <p align="center">  ♂︎  **The Masculine Formula**
 
 <br>
 
@@ -572,7 +572,7 @@ $$\Huge \forall x \neg \Phi(x)$$
 \Huge \forall x \neg \Phi(x)
 ```
 
-### <p align="center"> [Where]() the universal quantifier ($\forall\$) applies to all $x$, negating the property $\Phi$.
+### <p align="center"> Where the universal quantifier ($\forall\$) applies to all $x$, negating the property $\Phi$.
 
 
 
@@ -584,7 +584,7 @@ $$\Huge \forall x \neg \Phi(x)$$
 <br><br>
 
 
-###  <p align="center"> ♀︎  [**The Feminine Formula**](): 
+###  <p align="center"> ♀︎  **The Feminine Formula**:
 
 <br>
 
@@ -597,19 +597,19 @@ $$\Huge \neg \exists x \neg \Phi(x)$$
  \neg \exists x \neg \Phi(x)
 ```
 
-### <p align="center"> [Negating]() the existence of any $x$ not having property $\Phi$.
+### <p align="center"> Negating the existence of any $x$ not having property $\Phi$.
 
 
 <br><br><br>
 
 
-[Both formulas]() express fundamental [logical structures]()  underlying Lacan's conceptualization of [sexuation]()  and [sexual difference]() , where $\Phi(x)$ can be read as the [phallic function]()  or [castration law]()  applied to the [speaking subject]()  $x$.
+Both formulas express fundamental logical structures  underlying Lacan's conceptualization of sexuation  and sexual difference , where $\Phi(x)$ can be read as the phallic function  or castration law  applied to the speaking subject  $x$.
 
 
 <br>
 
 
-The SymPy expressions printed (`Phi(x)` and `Not(Phi(x))`) demonstrate how these [logical functions]() are represented [symbolically in Python]() , linking [Lacan's psychoanalytic]() theory with [formal symbolic logic]().
+The SymPy expressions printed (`Phi(x)` and `Not(Phi(x))`) demonstrate how these logical functions are represented symbolically in Python , linking Lacan's psychoanalytic theory with formal symbolic logic.
 
 
 
@@ -617,15 +617,15 @@ The SymPy expressions printed (`Phi(x)` and `Not(Phi(x))`) demonstrate how these
 
 
 
-## [Limits of Formalization: Gödel’s Incompleteness Theorems and Lacanian Theory]()
+## Limits of Formalization: Gödel’s Incompleteness Theorems and Lacanian Theory
 
 <br>
 
-This repository not only formalizes Lacan’s psychoanalytic theory, but also acknowledges the [**limits of all formal systems**]() as demonstrated by [**Gödel’s incompleteness theorems**](). No [axiomatic model—whether]()  in mathematics, logic, or psychoanalysis can be both complete and consistent. There will always be aspects of [reality]() (the “real” in Lacanian terms) that escape symbolic capture.
+This repository not only formalizes Lacan’s psychoanalytic theory, but also acknowledges the **limits of all formal systems** as demonstrated by **Gödel’s incompleteness theorems**. No axiomatic model—whether  in mathematics, logic, or psychoanalysis can be both complete and consistent. There will always be aspects of reality (the “real” in Lacanian terms) that escape symbolic capture.
 
 <br>
 
-This parallel reinforces Lacan's insight that the unconscious and human subjectivity remain fundamentally open and incomplete, echoing the [**lack in the Other**]()  and the inherent boundaries of any modeling approach—critical for anyone working in [Humanistic AI]().
+This parallel reinforces Lacan's insight that the unconscious and human subjectivity remain fundamentally open and incomplete, echoing the **lack in the Other**  and the inherent boundaries of any modeling approach—critical for anyone working in Humanistic AI.
 
 <br>
 
@@ -635,15 +635,15 @@ Below, I develop this parallel including the most relevant mathematical formaliz
 <br>
 
 
-### 1. [Gödel and the limitations of formalization]():
+### 1. Gödel and the limitations of formalization:
 
-Gödel proved that [**no sufficiently powerful formal system**]() (such as basic arithmetic) can be both *complete* and *consistent*.
+Gödel proved that **no sufficiently powerful formal system** (such as basic arithmetic) can be both *complete* and *consistent*.
 
 
 <br>
 
 
-### - [**First Incompleteness Theorem**](): There exist true propositions in arithmetic that can never be proven within the formal system itself.
+### - **First Incompleteness Theorem**: There exist true propositions in arithmetic that can never be proven within the formal system itself.
 
 Mathematically, given a consistent and recursively enumerable formal system $F\$ that includes arithmetic, there is a statement $G_F\$ (called the Gödel sentence) such that:
 
@@ -666,19 +666,19 @@ F \not\vdash G_F \quad \text{and} \quad F \not\vdash \neg G_F
 
 <br>
 
-### <p align="center"> [That is](): neither $G_F\$ nor its negation can be proven in $F\$, rendering $F\$ incomplete.
+### <p align="center"> That is: neither $G_F\$ nor its negation can be proven in $F\$, rendering $F\$ incomplete.
 
 
 <br><br>
 
 
-### <p align="center">   ───────── ⋆⋅[✮]()⋅⋆ ───────── 
+### <p align="center">   ───────── ⋆⋅✮⋅⋆ ─────────
 
 
 <br><br>
 
 
-### - [**Second Incompleteness Theorem**](): The system $F\$ cannot prove its own consistency, formally expressed as:
+### - **Second Incompleteness Theorem**: The system $F\$ cannot prove its own consistency, formally expressed as:
 
 <br><br>
 
@@ -697,31 +697,31 @@ F \not\vdash \mathrm{Consis}(F)
 <br>
 
 
-### <p align="center"> [Where](): $\mathrm{Consis}(F)$ is a formula within the system expressing the “non-contradiction” of $F\$.
+### <p align="center"> Where: $\mathrm{Consis}(F)$ is a formula within the system expressing the “non-contradiction” of $F\$.
 
 
 <br><br>
 
 
-### 2. [Conceptual translation to Lacan and psychoanalysis]():
+### 2. Conceptual translation to Lacan and psychoanalysis:
 
 
 <br>
 
-The psychoanalytic subject’s experience, according to Lacan, is marked by a structure of *lack*, which he calls the [**“Real”**](); a domain resisting full symbolization by the [**“Symbolic”**]()  (language and its rules). This Real is precisely what escapes any complete and closed formalization.
+The psychoanalytic subject’s experience, according to Lacan, is marked by a structure of *lack*, which he calls the **“Real”**; a domain resisting full symbolization by the **“Symbolic”**  (language and its rules). This Real is precisely what escapes any complete and closed formalization.
 
 
 <br>
 
- - The [**“Other”**]()  (in Lacanian theory, the symbolic instance) contains a fundamental [*lack*]() , a kind of **structural incompleteness** that prevents the subject from being perfectly represented or captured in totality.
+ - The **“Other”**  (in Lacanian theory, the symbolic instance) contains a fundamental *lack* , a kind of **structural incompleteness** that prevents the subject from being perfectly represented or captured in totality.
 
- - Just as [Gödel]()  shows that every formal system has inevitable limits (undemonstrable truths), the Lacanian subject experiences their unconscious as marked by an [“excess” beyond the symbolic]() , not fully representable or accessible.
+ - Just as Gödel  shows that every formal system has inevitable limits (undemonstrable truths), the Lacanian subject experiences their unconscious as marked by an “excess” beyond the symbolic , not fully representable or accessible.
 
  
 <br><br>
 
 
-### 3.[ Formalism and the subject's experience — mathematical/psychoanalytic parallel]():
+### 3. Formalism and the subject's experience — mathematical/psychoanalytic parallel:
 
 <br>
 
@@ -737,91 +737,91 @@ We can express analogously the paradox of subject and formal system as follows:
 <br><br>
 
 
-### 4. [Note on the syntactic construction of the Gödel sentence]():
+### 4. Note on the syntactic construction of the Gödel sentence:
 
-The [Gödel sentence]()  $G_F\$ is constructed to indirectly refer to itself via arithmetic on natural numbers, employing a method of arithmetization of syntax (Gödel numbering), which enables encoding meta-mathematical statements inside the formal system itself.
+The Gödel sentence  $G_F\$ is constructed to indirectly refer to itself via arithmetic on natural numbers, employing a method of arithmetization of syntax (Gödel numbering), which enables encoding meta-mathematical statements inside the formal system itself.
 
 
 <br>
 
 
-## [Lacan’s Graph of Desire: A Comprehensive Visual Guide]()
+## Lacan’s Graph of Desire: A Comprehensive Visual Guide
 
 <br>
 
-Jacques Lacan's [**Graph of Desire**]() (or Graph of the Analytic Act) is a formal, schematic diagram he developed to represent the complex structures of subjectivity, desire, and the unconscious in psychoanalysis. It elaborates how desire functions in relation to the subject and language, revealing the dynamics of the split or barred subject (*$*) as situated within the Symbolic order.
+Jacques Lacan's **Graph of Desire** (or Graph of the Analytic Act) is a formal, schematic diagram he developed to represent the complex structures of subjectivity, desire, and the unconscious in psychoanalysis. It elaborates how desire functions in relation to the subject and language, revealing the dynamics of the split or barred subject (*$*) as situated within the Symbolic order.
 
 <br>
 
-### ➠ [Key points about Lacan's Graph of Desire include]():
+### ➠ Key points about Lacan's Graph of Desire include:
 
 <br>
 
-- [It is a **"flattened" representation** of the crossing between two pathways](): the [**signifying chain**> (sequence of linguistic signs with meaning) and the **vector of desire** (the will or volition of the subject, expressed metaphorically and timelessly). The graph thus captures how desire operates amidst language and symbolic limitation.
+- It is a **"flattened" representation** of the crossing between two pathways: the [**signifying chain**> (sequence of linguistic signs with meaning) and the **vector of desire** (the will or volition of the subject, expressed metaphorically and timelessly). The graph thus captures how desire operates amidst language and symbolic limitation.
 
 <br>
 
-- [The barred subject (*$*) is central](): it designates the split or conflicted human subject formed in the process of individuation beginning in infancy through the loss of symbiotic relations (with the mother), mediated by language. Desire is thus marked by a fundamental **lack** or absence never fully satisfied, only substituted by other objects.
+- The barred subject (*$*) is central: it designates the split or conflicted human subject formed in the process of individuation beginning in infancy through the loss of symbiotic relations (with the mother), mediated by language. Desire is thus marked by a fundamental **lack** or absence never fully satisfied, only substituted by other objects.
 
 <br>
 
-- [The points where the vector of desire and the signifying chain cross](), represent moments of **Freudian double inscription**, where conscious and unconscious meanings coincide and constrain each other, reflecting the structure of psychoanalytic experience.
+- The points where the vector of desire and the signifying chain cross, represent moments of **Freudian double inscription**, where conscious and unconscious meanings coincide and constrain each other, reflecting the structure of psychoanalytic experience.
 
 <br>
 
-- [Lacan used several versions or steps of these graphs](), beginning from a basic "elementary cell," progressively elaborating the formation of the ego ideal and the subject's positioning relative to the Other and the Law; notably, the [“Name-of-the-Father”]() as [symbolic prohibition]().
+- Lacan used several versions or steps of these graphs, beginning from a basic "elementary cell," progressively elaborating the formation of the ego ideal and the subject's positioning relative to the Other and the Law; notably, the “Name-of-the-Father” as symbolic prohibition.
 
 <br>
 
-- The graph illustrates how [**desire is always the desire of the Other**]() , meaning the subject seeks desire validated or recognized by the [symbolic Other]() — the social or linguistic Otherness that shapes subjectivity.
+- The graph illustrates how **desire is always the desire of the Other** , meaning the subject seeks desire validated or recognized by the symbolic Other — the social or linguistic Otherness that shapes subjectivity.
 
 <br>
 
-- [Lacan describes the subject]() not as a fixed, autonomous individual but as constituted through language and desire, with the ego as an object rather than true subjectivity.
+- Lacan describes the subject not as a fixed, autonomous individual but as constituted through language and desire, with the ego as an object rather than true subjectivity.
   
 <br>
 
-In sum, Lacan’s Graph of Desire is a conceptual and formal tool to map the [relations]() between [language]() , [desire](), the [split subject](), and the [unconscious]() in psychoanalytic theory. It is often studied to understand how [desire]()  eludes fulfillment while [structuring]()  human subjectivity within [symbolic and imaginary dimensions]().
+In sum, Lacan’s Graph of Desire is a conceptual and formal tool to map the relations between language , desire, the split subject, and the unconscious in psychoanalytic theory. It is often studied to understand how desire  eludes fulfillment while structuring  human subjectivity within symbolic and imaginary dimensions.
 
 
 <br><br>
 
 
-| [Aspect]()                    | [Description]()                                                                                  |
+| Aspect                    | Description                                                                                  |
 |----------------------------- |--------------------------------------------------------------------------------------------------|
-| [Signifying chain (S → S')]()   | Linguistic progression from sign to meaning with duration                                         |
-| [Vector of desire]()              | Metaphorical, atemporal representation of the subject’s volition and desire (*$*)                 |
-| [Split subject (*$*)]()         | Barred subject formed by loss and language mediation, fundamentally divided and lacking          |
-| [Crossings]()                   | Points of Freudian double inscription—interaction of conscious and unconscious meaning             |
-| [Ego ideal and Law]()           | Formation of ego ideal and imposition of symbolic Law (e.g., Name-of-the-Father) outline subject’s position |
-| [Desire]()                      | Always the desire of the Other; subject’s desire mediated by symbolic Other                        |
+| Signifying chain (S → S')   | Linguistic progression from sign to meaning with duration                                         |
+| Vector of desire              | Metaphorical, atemporal representation of the subject’s volition and desire (*$*)                 |
+| Split subject (*$*)         | Barred subject formed by loss and language mediation, fundamentally divided and lacking          |
+| Crossings                   | Points of Freudian double inscription—interaction of conscious and unconscious meaning             |
+| Ego ideal and Law           | Formation of ego ideal and imposition of symbolic Law (e.g., Name-of-the-Father) outline subject’s position |
+| Desire                      | Always the desire of the Other; subject’s desire mediated by symbolic Other                        |
 
 
 <br>
 
 
-### [Lacan constructs the complete graph in **four stages**](), each building in complexity to illustrate the full structure. These stages are pedagogical devices, as the graph always exists as a whole.
+### Lacan constructs the complete graph in **four stages**, each building in complexity to illustrate the full structure. These stages are pedagogical devices, as the graph always exists as a whole.
 
 
 <br><br>
 
-###  1.[ The Elementary Cell]()
+###  1. The Elementary Cell
 
-The [**Elementary Cell**]()  is the foundational stage of the Graph of Desire. It depicts the fundamental intersection of the [**signifying chain**]()  and the [**vector of the subject's intentionality**]()  (or desire).
+The **Elementary Cell**  is the foundational stage of the Graph of Desire. It depicts the fundamental intersection of the **signifying chain**  and the **vector of the subject's intentionality**  (or desire).
 
 
 <br>
 
-- The [**horizontal line**]()  represents the *[*diachronic signifying chain**]()  ($S \to S'$), which moves from a linguistic sign to a signification or meaning. It has duration.
+- The **horizontal line**  represents the **diachronic signifying chain**  ($S \to S'$), which moves from a linguistic sign to a signification or meaning. It has duration.
 
-- The [**horseshoe-shaped line**]()  represents the [**vector of the subject's desire**]()  ($\$$), which is expressed metaphorically and has no duration. This vector starts from the split or barred subject ($\$$).
+- The **horseshoe-shaped line**  represents the **vector of the subject's desire**  ($\$$), which is expressed metaphorically and has no duration. This vector starts from the split or barred subject ($\$$).
 
-The [**double intersection**]()  of these two lines illustrates the **nature of retroaction or [**point de capiton***]()  , where [meaning]()  is determined [retroactively]()  .
+The **double intersection**  of these two lines illustrates the **nature of retroaction or **point de capiton***  , where meaning  is determined retroactively  .
 
 <br>
 
  
- [**Visual Representation of the Elementary Cell:**]()
+ **Visual Representation of the Elementary Cell:**
 
 <br>
 
@@ -840,7 +840,7 @@ S ------------------ S' Signifying Chain
 
 
 
-###  2. [The Elementary Cell with the Locus of the Other]() (A)
+###  2. The Elementary Cell with the Locus of the Other (A)
 
 
 <br>
@@ -849,13 +849,13 @@ In the second stage, Lacan introduces the **locus of the Other (A)**, representi
 
 <br>
 
-- The [**prelinguistic mythical subject of pure need**]()  (represented by a triangle, or a rudimentary subject prior to language) must pass through the ["defiles of the signifier"]() .
+- The **prelinguistic mythical subject of pure need**  (represented by a triangle, or a rudimentary subject prior to language) must pass through the "defiles of the signifier" .
 
-- This process produces the [**divided subject**]()  $\bar{\textdollar}$, which is the result of entering the Symbolic order.
+- This process produces the **divided subject**  $\bar{\textdollar}$, which is the result of entering the Symbolic order.
 
 <br>
 
-[**Visual Representation adding**]() A and $s(A)$
+**Visual Representation adding** A and $s(A)$
 
 
 <br>
@@ -875,7 +875,7 @@ S ---------A------- S' Signifying Chain
 
 
 
-### 3. [The Graph of Demand and Desire]()
+### 3. The Graph of Demand and Desire
 
 <br>
 
@@ -883,7 +883,7 @@ This stage introduces the concepts of **demand** and **desire**, distinguishing 
 
 <br>
 
-- [It features two new symbols]():
+- It features two new symbols:
     
     - The **lozenge ($\diamond$)**, or *poinçon*, which indicates a relation of envelopment, conjunction, or disjunction between two elements. Lacan describes it as "soldering together" the mathematical symbols for "less than" and "more than".
     
@@ -897,7 +897,7 @@ This stage introduces the concepts of **demand** and **desire**, distinguishing 
 
 <br>
 
-[**Visual Representation (adding Demand and Desire)**]():
+**Visual Representation (adding Demand and Desire)**:
 
 <br>
 
@@ -917,17 +917,17 @@ S ---------A------- S' Signifying Chain
 
 <br><br><br>
 
-### 4. [The Complete Graph]()
+### 4. The Complete Graph
 
 <br>
 
-The **Complete Graph** is a complex [topological representation]() with [**two signifying chains**]90 and multiple intersecting vectors. It integrates all the elements from the previous stages and adds new dimensions related to the [**unconscious**](), [**enunciation**](), [**jouissance**](), and the [**drive**]().
+The **Complete Graph** is a complex topological representation with [**two signifying chains**]90 and multiple intersecting vectors. It integrates all the elements from the previous stages and adds new dimensions related to the **unconscious**, **enunciation**, **jouissance**, and the **drive**.
 
 <br>
 
-- The [**lower chain**]() (from signifier to voice) represents the [**conscious signifying chain**](), the **level of the statement**.
+- The **lower chain** (from signifier to voice) represents the **conscious signifying chain**, the **level of the statement**.
 
-- The [**upper chain**]() (from jouissance to castration) represents the [**signifying chain**]() in the unconscious**, the [**level of the enunciation**]().
+- The **upper chain** (from jouissance to castration) represents the **signifying chain** in the unconscious**, the **level of the enunciation**.
 
 
 The structure is duplicated, with the upper part of the graph mirroring the lower part's structure. This complete graph forms a series of interacting "systems" (both inter-subjective and intra-subjective), where elements can participate in multiple systems simultaneously.
@@ -935,19 +935,19 @@ The structure is duplicated, with the upper part of the graph mirroring the lowe
 <br>
 
 
-[**Key elements in the Complete Graph:**]():
+**Key elements in the Complete Graph:**:
 
-- [**$s(A)$**](): The signified of the Other, the subject's position in relation to the meaning produced by the Other.
+- **$s(A)$**: The signified of the Other, the subject's position in relation to the meaning produced by the Other.
 
-- [**$I(A)$**](): The Ego Ideal, the point from which the subject is seen as likable by the Other.
+- **$I(A)$**: The Ego Ideal, the point from which the subject is seen as likable by the Other.
 
-- [**(D)**](): The subject in relation to demand, leading to the Drive.
+- **(D)**: The subject in relation to demand, leading to the Drive.
 
-- [**$a$**](): *Objet petit a*, the object-cause of desire, linked to jouissance.
+- **$a$**: *Objet petit a*, the object-cause of desire, linked to jouissance.
 
 <br>
 
-[**Visual Representation (Conceptual overview of the Complete Graph):**]()
+**Visual Representation (Conceptual overview of the Complete Graph):**
 
 <br>
 
@@ -980,13 +980,13 @@ The structure is duplicated, with the upper part of the graph mirroring the lowe
 <br>
 
 
-***[Note](): The actual complete graph is much more intricate with specific paths and loops for fantasy, drive, etc., forming a dense network of vectors and points.***
+***Note: The actual complete graph is much more intricate with specific paths and loops for fantasy, drive, etc., forming a dense network of vectors and points.***
 
 
 
 <br><br>
 
-## The [Torsion]():
+## The Torsion:
 
 <br>
 
@@ -998,11 +998,11 @@ https://github.com/user-attachments/assets/9915b330-9845-421d-97ca-6f733d455db0
 <br><br>
 
 
-##   Lacan and the [Möbius Strip - Topology, Psychoanalysis]() and Representation
+##   Lacan and the Möbius Strip - Topology, Psychoanalysis and Representation
 
 <br>
 
-#### [Möbius Strip in Lacan's Psychoanalysis]():
+#### Möbius Strip in Lacan's Psychoanalysis:
 
 <br>
 
@@ -1010,13 +1010,13 @@ The Möbius strip is a mathematical surface with a half-twist, forming **one con
 
 <br>
 
-- [**Key property:**](): Traveling on it covers what seem to be “two sides” without lifting the pen since it really has only one side.
+- **Key property:**: Traveling on it covers what seem to be “two sides” without lifting the pen since it really has only one side.
 
-- [**Lacan’s metaphor:**](): It illustrates how the subject’s inside and outside, or self and Other, are continuous and intertwined rather than opposed.
+- **Lacan’s metaphor:**: It illustrates how the subject’s inside and outside, or self and Other, are continuous and intertwined rather than opposed.
 
-- [**Psychoanalytic significance**](): Desire, language, and unconscious processes similarly cross and fold these boundaries, making the psyche a dynamic and paradoxical structure.
+- **Psychoanalytic significance**: Desire, language, and unconscious processes similarly cross and fold these boundaries, making the psyche a dynamic and paradoxical structure.
 
-- [**Clinical insight**]()(: Symptoms and identifications are points of twist or cut in this continuous flow, and psychoanalysis is a process of traversing and understanding this topology.
+- **Clinical insight**(: Symptoms and identifications are points of twist or cut in this continuous flow, and psychoanalysis is a process of traversing and understanding this topology.
 
 
 
@@ -1024,11 +1024,11 @@ The Möbius strip is a mathematical surface with a half-twist, forming **one con
 
 
 
-## [Lacan and the Möbius Strip: Topology, Psychoanalysis, and Representation]()
+## Lacan and the Möbius Strip: Topology, Psychoanalysis, and Representation
 
 <br>
 
-### What Is the [Möbius Strip]() ?
+### What Is the Möbius Strip ?
 
 The **Möbius strip** is a topological surface formed by taking a strip of paper, giving it a half-twist, and joining the ends to make a loop. It has the remarkable property of having only _one side_ and _one continuous edge_. If you trace along the surface, you pass “both sides” without ever crossing an edge, revealing a space where the usual binary oppositions (inside/outside) collapse.
 
@@ -1039,7 +1039,7 @@ The **Möbius strip** is a topological surface formed by taking a strip of paper
 
 <br><br>
 
-### [Lacan’s Use of the Möbius Strip in Psychoanalysis]()
+### Lacan’s Use of the Möbius Strip in Psychoanalysis
 
 <br>
 
@@ -1048,28 +1048,28 @@ Jacques Lacan employed the Möbius strip as a privileged topological metaphor to
 
 <br>
 
-- [**Ambiguity of Inside and Outside**](): The strip illustrates that the subject is not clearly divided between internal (self, unconscious) and external (Other, language, society); these aspects are dynamically continuous, as shown by the single surface of the Möbius strip.
+- **Ambiguity of Inside and Outside**: The strip illustrates that the subject is not clearly divided between internal (self, unconscious) and external (Other, language, society); these aspects are dynamically continuous, as shown by the single surface of the Möbius strip.
 
 <br>
 
-- [**Structure of Desire**](): Desire is conceptualized as an ongoing loop traversing between the subject and the Other, never fixed to one side but constantly moving and folding back on itself, like traveling along the Möbius strip’s twisted surface.
+- **Structure of Desire**: Desire is conceptualized as an ongoing loop traversing between the subject and the Other, never fixed to one side but constantly moving and folding back on itself, like traveling along the Möbius strip’s twisted surface.
 
 <br>
 
-- [**Unconscious as Language Structure**](): Just as the strip defies simple spatial logic, the unconscious defies the neat inside/outside division. The strip symbolizes how language and subjectivity are folded and inseparable, with “signifier” and “signified” linked in a continuous chain.
+- **Unconscious as Language Structure**: Just as the strip defies simple spatial logic, the unconscious defies the neat inside/outside division. The strip symbolizes how language and subjectivity are folded and inseparable, with “signifier” and “signified” linked in a continuous chain.
 
 <br>
 
-- [**Clinical Implications**](): Symptoms and psychic phenomena can be seen as “twist points” or “cuts” on the strip that break but also constitute the continuous flow of signification and desire. The analytic process can be conceptualized as “traversing the fantasy,” moving along the strip beyond fixed identifications.
+- **Clinical Implications**: Symptoms and psychic phenomena can be seen as “twist points” or “cuts” on the strip that break but also constitute the continuous flow of signification and desire. The analytic process can be conceptualized as “traversing the fantasy,” moving along the strip beyond fixed identifications.
 
 <br>
 
-- [**Relation to Other Topological Figures**](): Lacan’s broader topological toolbox includes the torus, Klein bottle, cross-cap, and Borromean knot, each representing other complex structures in psychoanalysis (imaginary, symbolic, real, and their interrelations).
+- **Relation to Other Topological Figures**: Lacan’s broader topological toolbox includes the torus, Klein bottle, cross-cap, and Borromean knot, each representing other complex structures in psychoanalysis (imaginary, symbolic, real, and their interrelations).
 
 <br>
 
 
-### - [Representations of the Möbius Strip]()
+### - Representations of the Möbius Strip
 
 <br>
 
@@ -1077,7 +1077,7 @@ Below are several simple ASCII art representations of the Möbius strip, suitabl
 
 <br>
 
-#### [1](). Basic Twisting Band (Simplified Shape)
+#### 1. Basic Twisting Band (Simplified Shape)
 
 <br>
 
@@ -1103,7 +1103,7 @@ Below are several simple ASCII art representations of the Möbius strip, suitabl
 
 <br>
 
-#### [2](). Stylized Loop with a 
+#### 2. Stylized Loop with a
 
 <br>
 
@@ -1122,22 +1122,22 @@ Below are several simple ASCII art representations of the Möbius strip, suitabl
 
 <br>
 
-###  [Möbius Strip](): Traversing the Sides of Subjectivity
+###  Möbius Strip: Traversing the Sides of Subjectivity
 
 <br>
 
-[**Clinical Example**]():
+**Clinical Example**:
 
 A patient insistently oscillates between feeling “inside” (withdrawn, self-absorbed) and “outside” (dependent or seeking validation). Every time therapy seems to clarify a boundary—such as understanding a symptom as “mine” versus “the Other’s”—the patient’s experience slips to the opposite side, as if the distinction melts away.
 
 <br>
 
-- [**Implication**]():
+- **Implication**:
 The Möbius strip helps the analyst and patient see that psychic boundaries (self/Other, conscious/unconscious) are fundamentally twisted and continuous. Recognizing this can reduce frustration in analytic work and foster acceptance of ambiguity within identity and desire, making the analytic process less about achieving “closure” and more about navigating complexity.
 
 <br>
 
-#### [3](). Zigzag Path Representing Half-Twist
+#### 3. Zigzag Path Representing Half-Twist
 
 <br>
 
@@ -1150,17 +1150,17 @@ Start ->———/\/\/\/\————< Back to Start
 <br><br>
 
 
-## [Lacan’s Topological Figures Beyond the Möbius Strip]()
+## Lacan’s Topological Figures Beyond the Möbius Strip
 
 
 <br>
 
 
-### [1](). Torus
+### 1. Torus
 
 <br>
 
-[**The torus**]() is a surface shaped like a doughnut: a circle rotated around an axis outside itself.
+**The torus** is a surface shaped like a doughnut: a circle rotated around an axis outside itself.
 
 Lacan uses the torus (toro in Portuguese) as an important topological figure in his psychoanalytic theory to represent the structure and dynamics of desire and subjectivity. The torus is a doughnut-shaped surface characterized by its ring form with a central hole, and it symbolizes continuity with a central void that is conceptually linked to Lacan’s notion of lack or "object a", the unattainable object of desire.
 
@@ -1171,11 +1171,11 @@ Lacan uses the torus (toro in Portuguese) as an important topological figure i
 
 <br>
 
-### [Torus](): 
+### Torus:
 
 <br>
 
-- [Key points about the torus in Lacan’s theory]():
+- Key points about the torus in Lacan’s theory:
 
 <br>  
 
@@ -1200,7 +1200,7 @@ Lacan uses the torus (toro in Portuguese) as an important topological figure i
 
 <br><br>
 
-[Below is a simple ASCII representation of the torus in Markdown format]():
+Below is a simple ASCII representation of the torus in Markdown format:
 
 
 <br>
@@ -1221,22 +1221,22 @@ Lacan uses the torus (toro in Portuguese) as an important topological figure i
 
 <br>
 
-#### [Lacanian Use]():
+#### Lacanian Use:
 
-- [**Psyche and Repetition**](): The torus shows cyclical structures in the psyche—repetition, desire circling a central void (the unattainable object a). It embodies continuity, yet the hole at its center represents the structural lack at the heart of subjectivity.
-
-<br>
-
-####  [Torus](): The Circuit of Repetitive Desire
+- **Psyche and Repetition**: The torus shows cyclical structures in the psyche—repetition, desire circling a central void (the unattainable object a). It embodies continuity, yet the hole at its center represents the structural lack at the heart of subjectivity.
 
 <br>
 
-[**Clinical Example**]():
+####  Torus: The Circuit of Repetitive Desire
+
+<br>
+
+**Clinical Example**:
 A patient repeatedly finds themselves in similar relational patterns—always circling back to the “same” dysfunctional relationship or self-defeating job scenario, despite conscious efforts to change.
 
 <br>
 
-- [**Implication**]():
+- **Implication**:
 The torus enables the analyst to conceptualize repetition compulsion not merely as a linear return of the same but as circulation around a structural hole: the *object a* (cause of desire). Analytically, interventions can focus less on content and more on how the repetitive pattern structures the patient’s world, potentially opening new routes of desire that recognize, rather than deny, lack.
 
 
@@ -1245,11 +1245,11 @@ The torus enables the analyst to conceptualize repetition compulsion not merely 
 
 
 
-### [2](). Klein Bottle
+### 2. Klein Bottle
 
 <br>
 
-[**The Klein bottle**]() is a non-orientable surface with no inside or outside. It cannot be fully represented in three dimensions without self-intersection.
+**The Klein bottle** is a non-orientable surface with no inside or outside. It cannot be fully represented in three dimensions without self-intersection.
 
 <br>
 
@@ -1259,7 +1259,7 @@ The torus enables the analyst to conceptualize repetition compulsion not merely 
 
 <br><br>
 
-### [Klein Bottle](): 
+### Klein Bottle:
 
 <br>
 
@@ -1280,34 +1280,34 @@ The torus enables the analyst to conceptualize repetition compulsion not merely 
 <br>
 
 
-### [Lacanian Use]():
+### Lacanian Use:
 
-- [**Beyond Distinction:**](): The Klein bottle challenges the division between inside and outside even more radically than the Möbius strip. For Lacan, it models the way language and subjectivity suffuse each other, erasing fixed boundaries between self and Other, conscious and unconscious.
-
- <br> 
-
-#### [Klein Bottle](): Inside/Outside Dissolution and Psychotic Structure
-
+- **Beyond Distinction:**: The Klein bottle challenges the division between inside and outside even more radically than the Möbius strip. For Lacan, it models the way language and subjectivity suffuse each other, erasing fixed boundaries between self and Other, conscious and unconscious.
 
  <br> 
 
-[**Clinical Example**]():
+#### Klein Bottle: Inside/Outside Dissolution and Psychotic Structure
+
+
+ <br> 
+
+**Clinical Example**:
 A psychotic patient lacks clear boundaries between thoughts and reality—their inner speech “leaks” into the outside world in the form of hallucinations or delusions. Ordinary distinctions between “what I think” and “what happens” collapse.
 
  <br> 
 
-- [**Implication**]():
+- **Implication**:
 The Klein bottle dramatizes this radical dissolution of boundaries. Clinically, this perspective warns against insisting on rigid ego boundaries or interpretation “from the outside.” Instead, the analyst might aim to support the emergence of some degree of distance or separation that helps the patient locate themselves in relation to language and reality.
 
 
 <br><br><br>
 
 
-### [3](). Borromean Knot
+### 3. Borromean Knot
 
 <br>
 
-The [**Borromean knot (or rings)**]() consists of three interlinked rings, no two of which are directly linked; removing one unlinks the rest.
+The **Borromean knot (or rings)** consists of three interlinked rings, no two of which are directly linked; removing one unlinks the rest.
 
 <br>
 
@@ -1318,7 +1318,7 @@ The [**Borromean knot (or rings)**]() consists of three interlinked rings, no tw
 
 <br><br>
 
-### [Borromean Knot]():
+### Borromean Knot:
 
 <br>
 
@@ -1338,23 +1338,23 @@ The [**Borromean knot (or rings)**]() consists of three interlinked rings, no tw
 
 <br>
 
-### [Lacanian Use]():
+### Lacanian Use:
 
-- [**Registers of the Psyche:**](): The Borromean knot models the Real, the Symbolic, and the Imaginary—Lacan’s three primary registers. The subject’s coherence depends on the way these link together; if any are cut, psychic coherence collapses. It’s central in Lacan’s late work to show the topology of psychic structure and the impact of trauma or symptom.
-
-<br>
-
-#### [Borromean Knot](): Psychotic Breaks and Knotting Symptoms
+- **Registers of the Psyche:**: The Borromean knot models the Real, the Symbolic, and the Imaginary—Lacan’s three primary registers. The subject’s coherence depends on the way these link together; if any are cut, psychic coherence collapses. It’s central in Lacan’s late work to show the topology of psychic structure and the impact of trauma or symptom.
 
 <br>
 
+#### Borromean Knot: Psychotic Breaks and Knotting Symptoms
 
-[**Clinical Example**]():
+<br>
+
+
+**Clinical Example**:
 A patient who previously functions well suddenly experiences a psychotic break following trauma, with symptoms such as delusions, hallucinations, or disintegration of meaning. There is a sense of unraveling or falling apart that the patient cannot control.
 
 <br>
 
-- [**Implication**]():
+- **Implication**:
 The Borromean knot models how the Real, Symbolic, and Imaginary need to be linked for psychic stability. A “break in the knot” after trauma explains the onset of florid symptoms. Analytically, the goal may be less about restoring the previous state and more about helping the patient re-knot these registers—sometimes by supporting the formation of a stabilizing symptom (“sinthome”), such as a creative activity, relationship, or belief.
 
 
@@ -1362,21 +1362,21 @@ The Borromean knot models how the Real, Symbolic, and Imaginary need to be linke
 <br><br>
 
 
-## [Summary Table](): Lacan’s Main Topological Figures
+## Summary Table: Lacan’s Main Topological Figures
 
 <br>
 
 | Topological Figure | ASCII/Markdown Example | Psychoanalytic Meaning |
 | :-- | :-- | :-- |
-| [Möbius Strip]()   | `see above` | Inside/outside continuity, paradoxical subjectivity             |
-| [Torus]()          | `see above` | Repetition, the circuit of desire around lack (object a)        |
-| [Klein Bottle]()   | `see above` | Radical erasure of inner/outer, entwined subject/Other          |
-| [Borromean Knot]() | `see above` | Interlocking of Real, Symbolic, Imaginary (fundamental linkage) |
+| [Möbius Strip](#lacan-and-the-m%C3%B6bius-strip-topology-psychoanalysis-and-representation) | `see above` | Inside/outside continuity, paradoxical subjectivity |
+| [Torus](#1-torus) | `see above` | Repetition, the circuit of desire around lack (object a) |
+| [Klein Bottle](#2-klein-bottle) | `see above` | Radical erasure of inner/outer, entwined subject/Other |
+| [Borromean Knot](#3-borromean-knot) | `see above` | Interlocking of Real, Symbolic, Imaginary (fundamental linkage) |
 
 
 <br>
 
-### [Explanations]():
+### Explanations:
 
 <br>
 
@@ -1387,26 +1387,26 @@ The Borromean knot models how the Real, Symbolic, and Imaginary need to be linke
 
 <br><br>
 
-## [Acknowledgment]()
+## Acknowledgment
 
 <br>
 
-This repository will continue to develop with the valuable support of [<span style="color:teal"><b>Dr. André Iório, Ph.D.</b></span>](https://www.linkedin.com/in/andre-iorio-40721b170/) specialized in [<span style="color:teal"><b>Clinical Psychiatry and Psychology</b></span>]() and graduated from the [<span style="color:teal"><b>University of São Paulo (USP)</b></span>]() as well as [<span style="color:teal"><b>Ph.D. in Clinical Psychology from PUC-SP</b></span>](). His expertise integrates [<span style="color:green"><b><i>Clinical Rigor</i></b></span>](), [<span style="color:green"><b><i>Ethics</i></b></span>](), and [<span style="color:green"><b><i>Interdisciplinarity</i></b></span>](), fostering the integration of [<span style="color:green"><b><i>Psychoanalysis</i></b></span>](), [<span style="color:green"><b><i>Mathematics</i></b></span>](), and [<span style="color:green"><b><i>Artificial Intelligence</i></b></span>]().  
+This repository will continue to develop with the valuable support of [<span style="color:teal"><b>Dr. André Iório, Ph.D.</b></span>](https://www.linkedin.com/in/andre-iorio-40721b170/) specialized in <span style="color:teal"><b>Clinical Psychiatry and Psychology</b></span> and graduated from the <span style="color:teal"><b>University of São Paulo (USP)</b></span> as well as <span style="color:teal"><b>Ph.D. in Clinical Psychology from PUC-SP</b></span>. His expertise integrates <span style="color:green"><b><i>Clinical Rigor</i></b></span>, <span style="color:green"><b><i>Ethics</i></b></span>, and <span style="color:green"><b><i>Interdisciplinarity</i></b></span>, fostering the integration of <span style="color:green"><b><i>Psychoanalysis</i></b></span>, <span style="color:green"><b><i>Mathematics</i></b></span>, and <span style="color:green"><b><i>Artificial Intelligence</i></b></span>.
 
 <br>
 
-Additionally, [<span style="color:teal"><b>Dr. André</b></span>]() contributes actively to [<span style="color:teal"><b>MindfulAI</b></span>](), working with the [<span style="color:teal"><b>Mindful Technology</b></span>](), without involvement in clinical treatments. In his professional practice of [<span style="color:teal"><b>Psychiatry</b></span>](), and [<span style="color:teal"><b>Psychotherapy</b></span>](), he employs [<span style="color:green"><b><i>Mindful Techniques</i></b></span>](), strengthening the integration of <span style="color:green"><b>Science</b></span>, <span style="color:green"><b>Technology</b></span>, and <span style="color:green"><b>Mental Health</b></span>.  
+Additionally, <span style="color:teal"><b>Dr. André</b></span> contributes actively to <span style="color:teal"><b>MindfulAI</b></span>, working with the <span style="color:teal"><b>Mindful Technology</b></span>, without involvement in clinical treatments. In his professional practice of <span style="color:teal"><b>Psychiatry</b></span>, and <span style="color:teal"><b>Psychotherapy</b></span>, he employs <span style="color:green"><b><i>Mindful Techniques</i></b></span>, strengthening the integration of <span style="color:green"><b>Science</b></span>, <span style="color:green"><b>Technology</b></span>, and <span style="color:green"><b>Mental Health</b></span>.
 
 <br>
 
-Thanks to his [<span style="color:teal"><b>partnership</b></span>](), and [<span style="color:teal"><b>contribution</b></span>](), part of this project’s results will be presented at the [<span style="color:teal"><b>Summit IEIA</b></span>](https://www.summitieia.com/) — the [<span style="color:green"><b><i>Leading International Event</i></b></span>](), on [<span style="color:green"><b><i>Emotional Intelligence</i></b></span>](), and [<span style="color:green"><b><i>Artificial Intelligence</i></b></span>](), — reinforcing the [<span style="color:green"><b><i>scientific</i></b></span>](), and [<span style="color:green"><b><i>social impact</i></b></span>](), of research in [<span style="color:teal"><b>Applied Mental Health</b></span>](), and [<span style="color:teal"><b>Digital Ethics</b></span>]().
+Thanks to his <span style="color:teal"><b>partnership</b></span>, and <span style="color:teal"><b>contribution</b></span>, part of this project’s results will be presented at the [<span style="color:teal"><b>Summit IEIA</b></span>](https://www.summitieia.com/) — the <span style="color:green"><b><i>Leading International Event</i></b></span>, on <span style="color:green"><b><i>Emotional Intelligence</i></b></span>, and <span style="color:green"><b><i>Artificial Intelligence</i></b></span>, — reinforcing the <span style="color:green"><b><i>scientific</i></b></span>, and <span style="color:green"><b><i>social impact</i></b></span>, of research in <span style="color:teal"><b>Applied Mental Health</b></span>, and <span style="color:teal"><b>Digital Ethics</b></span>.
 
 
 
 <br><br>
 
 
-## [Resources and References]()
+## Resources and References
 
 <br>
 
@@ -1422,7 +1422,7 @@ Thanks to his [<span style="color:teal"><b>partnership</b></span>](), and [<span
 
 <br>
 
-### [Links]()
+### Links
 
 - 1: https://arxiv.org/pdf/2309.06707.pdf
 
@@ -1456,7 +1456,7 @@ Thanks to his [<span style="color:teal"><b>partnership</b></span>](), and [<span
 
 <br><br>
 
-## [Contributing]()
+## Contributing
 
 <br>
 
@@ -1475,7 +1475,7 @@ Submit issues or pull requests via GitHub.
 ## 💌 [Let the data flow... Ping Me !](mailto:fabicampanari@proton.me)
 
 
-#### [Contact and Support]()
+#### Contact and Support
 
 - For notebook files, detailed tutorials, or enhanced visualizations, please reach out.
 - Interested in Python notebooks simulating these dynamics or advanced Humanistic AI models? Just ask!
@@ -1506,7 +1506,7 @@ Submit issues or pull requests via GitHub.
 
 #
 
-##### <p align="center">Copyright 2025 Mindful-AI-Assistants. Code released under the  [MIT license.](https://github.com/Mindful-AI-Assistants/lacan-psychoanalysis-math-graphs/blob/28d9178584b831679dec129fb0aa040203ce0e9e/LICENSE.md)
+##### <p align="center">Copyright 2025 Mindful-AI-Assistants. Code released under the  [MIT license.](LICENSE.md)
 
 
 

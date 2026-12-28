@@ -4,15 +4,15 @@
  
 <br><br>
 
-# <p align="center"> 𝚿 [Grafo do Desejo de Lacan]() 𝛷 [Formalização Matemática & Psicanálise Computacional]() ⚤ </p>
+# <p align="center"> 𝚿 Grafo do Desejo de Lacan 𝛷 Formalização Matemática & Psicanálise Computacional ⚤ </p>
 
 <br>
 
-[Jacques Lacan](), [**Grafo do Desejo**]() (Francês: *graphe du désir*) é uma ferramenta conceitual central em sua teoria psicanalítica. É um **modelo topológico** que representa graficamente a estrutura complexa do desejo humano e da subjetividade, mediada pela linguagem e pelo Outro Simbólico. Desenvolvido em seus seminários, notadamente em [*Les formations de l'inconscient* (1957-58)]() e [*The Subversion of the Subject and the Dialectic of Desire* (1960)](), o grafo ilustra os "momentos lógicos" da formação do sujeito falante, em vez de um desenvolvimento cronológico.
+Jacques Lacan, **Grafo do Desejo** (Francês: *graphe du désir*) é uma ferramenta conceitual central em sua teoria psicanalítica. É um **modelo topológico** que representa graficamente a estrutura complexa do desejo humano e da subjetividade, mediada pela linguagem e pelo Outro Simbólico. Desenvolvido em seus seminários, notadamente em *Les formations de l'inconscient* (1957-58) e *The Subversion of the Subject and the Dialectic of Desire* (1960), o grafo ilustra os "momentos lógicos" da formação do sujeito falante, em vez de um desenvolvimento cronológico.
 
 <br><br>
 
-## [Contributors]()
+## Contributors
 
 <br>
 
@@ -40,7 +40,7 @@
 >
 > <br>
 >
-> * Parte dos resultados deste projeto será apresentada pelo [**Dr. André Iório**](https://www.linkedin.com/in/andre-iorio-40721b170/) no [**Summit IEIA**](https://www.summitieia.com/) — o [*principal evento internacional*]() sobre [*Inteligência Emocional & Inteligência Artificial*]().
+> * Parte dos resultados deste projeto será apresentada pelo [**Dr. André Iório**](https://www.linkedin.com/in/andre-iorio-40721b170/) no [**Summit IEIA**](https://www.summitieia.com/) — o *principal evento internacional* sobre *Inteligência Emocional & Inteligência Artificial*.
 >
 > <br>
 
@@ -53,13 +53,13 @@
 > [!TIP]
 >
 >  
->  #### 🎧 *Lectures on Lacan* — [ ***Seminário XXI: Les non-dupes errent*** ]()
+>  #### 🎧 *Lectures on Lacan* —  ***Seminário XXI: Les non-dupes errent***
 >
 >
->  #### por [**Prof. Dr. Samuel McCormick**]()
+>  #### por **Prof. Dr. Samuel McCormick**
 >
 > 
->   ##### [*“Os não-enganados erram”*]() — O jogo de palavras enigmático de Lacan explora como aqueles que acreditam não serem enganados pelas estruturas simbólicas são, na verdade, os mais presos a elas.
+>   ##### *“Os não-enganados erram”* — O jogo de palavras enigmático de Lacan explora como aqueles que acreditam não serem enganados pelas estruturas simbólicas são, na verdade, os mais presos a elas.
 >
 > <br>
 > 
@@ -91,41 +91,41 @@ https://github.com/user-attachments/assets/7380e439-6547-400b-8ef1-d03d2f9bf2e0
 
 ## Índice
 
-- [Visão Geral](#overview)
-- [Conteúdo](#what’sinside)
-- [Contexto sobre Lacan e Psicanálise Computacional]()
-- [Conceitos-Chave](#key-concepts)
-- [Formalização Computacional Recente](#recent-computational-formalization)
-- [Estrutura do Repositório](#repository-structure)
-- [Instalação](#installation)
-- [Uso e Exemplos](#usage-and-examples)
-- [Visualização de Conceitos Lacanianos Usando Python]()
-- [Limites da Formalização: Teoremas da Incompletude de Gödel & Teoria Lacaniana](#limits-of-formalization-g%C3%B6dels-incompleteness-theorems-and-lacanian-theory)
-- [Grafo do Desejo de Lacan: Guia Visual Completo]()
-- [Lacan e a Fita de Möbius - Topologia, Psicanálise e Representação]()
-- [Figuras Topológicas de Lacan Além da Möbius - TORUS]()
-- [Agradecimentos](#acknowledment)
-- [Recursos e Referências]()
-- [Contribuições](#contributing)
-- [Deixe os dados fluírem... Me Contate!]()
-- [Licença](#license)
+- [Visão Geral](#visão-geral)
+- [Conteúdo](#conteúdo)
+- [Contexto sobre Lacan e Psicanálise Computacional](README.md#background-on-lacan-and-computational-psychoanalysis)
+- [Conceitos-Chave](README.md#key-concepts)
+- [Formalização Computacional Recente](README.md#recent-computational-formalization)
+- [Estrutura do Repositório](README.md#repository-structure)
+- [Instalação](README.md#installation)
+- [Uso e Exemplos](README.md#usage-and-examples)
+- [Visualização de Conceitos Lacanianos Usando Python](README.md#visualization-of-lacanian-concepts-using-python)
+- [Limites da Formalização: Teoremas da Incompletude de Gödel & Teoria Lacaniana](README.md#limits-of-formalization-g%C3%B6dels-incompleteness-theorems-and-lacanian-theory)
+- [Grafo do Desejo de Lacan: Guia Visual Completo](README.md#lacans-graph-of-desire-a-comprehensive-visual-guide)
+- [Lacan e a Fita de Möbius - Topologia, Psicanálise e Representação](README.md#lacan-and-the-m%C3%B6bius-strip-topology-psychoanalysis-and-representation)
+- [Figuras Topológicas de Lacan Além da Möbius - TORUS](README.md#lacans-topological-figures-beyond-the-m%C3%B6bius-strip)
+- [Agradecimentos](README.md#acknowledgment)
+- [Recursos e Referências](README.md#resources-and-references)
+- [Contribuições](README.md#contributing)
+- [Deixe os dados fluírem... Me Contate!](README.md#contact-and-support)
+- [Licença](LICENSE.md)
 
 <br><br>
 
-## [Visão Geral]():
+## Visão Geral:
 
-Este repositório oferece uma exploração profunda da [**teoria psicanalítica de Jacques Lacan**](), com foco no [**Grafo do Desejo**]() e nas representações simbólicas e topológicas formais do inconsciente e do desejo.
+Este repositório oferece uma exploração profunda da **teoria psicanalítica de Jacques Lacan**, com foco no **Grafo do Desejo** e nas representações simbólicas e topológicas formais do inconsciente e do desejo.
 
-Ao conectar psicanálise com matemática simbólica e frameworks computacionais como o [**Princípio de Energia Livre (FEP)**](), este projeto integra psicanálise, linguística, ciência cognitiva e [**Humanistic AI**]().
+Ao conectar psicanálise com matemática simbólica e frameworks computacionais como o **Princípio de Energia Livre (FEP)**, este projeto integra psicanálise, linguística, ciência cognitiva e **Humanistic AI**.
 
 <br><br>
 
-## [Conteúdo]()
+## Conteúdo
 
-- [**Visualizações LaTeX/TikZ**]() dos principais grafos de Lacan, incluindo o Grafo do Desejo, com elementos como o [sujeito barrado]() ($\bar{\textdollar}$), [Outro]() ($A$) e [objet petit]() ($a$).
+- **Visualizações LaTeX/TikZ** dos principais grafos de Lacan, incluindo o Grafo do Desejo, com elementos como o sujeito barrado ($\bar{\textdollar}$), Outro ($A$) e objet petit ($a$).
 
-- [**Notebooks Python/Jupyter**]() — simulando dinâmicas inspiradas em Lacan usando:
+- [**Notebook Python/Jupyter**](Grapgh-Code/lacan-graph.ipynb) — visualizando o grafo e ilustrando expressões simbólicas usando:
 
-  - [**NetworkX**]() — visualização de nós e arestas de grafos  
-  - [**Matplotlib**]() — plotagem do vetor do desejo (curva ferradura)  
-  - [**SymPy**]() — lógica simbólica para expressar os matemas de sexuação de Lacan
+  - **NetworkX** — visualização de nós e arestas de grafos
+  - **Matplotlib** — plotagem do vetor do desejo (curva ferradura)
+  - **SymPy** — lógica simbólica para expressar os matemas de sexuação de Lacan
