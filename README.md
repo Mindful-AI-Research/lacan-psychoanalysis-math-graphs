@@ -107,23 +107,23 @@ https://github.com/user-attachments/assets/7380e439-6547-400b-8ef1-d03d2f9bf2e0
 
 - [Overview](#overview)
 - [Introduction](#introduction)
-- [What’s Inside](#what’sinside)
-- [Background on Lacan and Computational Psychoanalysis]()
+- [What’s Inside](#whats-inside)
+- [Background on Lacan and Computational Psychoanalysis](#background-on-lacan-and-computational-psychoanalysis)
 - [Key Concepts](#key-concepts)
 - [Recent Computational Formalization](#recent-computational-formalization)
 - [Repository Structure](#repository-structure)
 - [Installation](#installation)
 - [Usage and Examples](#usage-and-examples)
-- [Visualization of Lacanian Concepts Using Python]()
+- [Visualization of Lacanian Concepts Using Python](#visualization-of-lacanian-concepts-using-python)
 - [Limits of Formalization: Gödel \& Lacan](#limits-of-formalization-g%C3%B6dels-incompleteness-theorems-and-lacanian-theory)
-- [Lacan’s Graph of Desire: A Comprehensive Visual Guide]()
-- [Lacan and the Möbius Strip - Topology, Psychoanalysis, and Representation]()
-- [Lacan’s Topological Figures Beyond the Möbius - TORUS]()
-- [Acknowledgment](#acknowledment)
-- [Resources and References]()
+- [Lacan’s Graph of Desire: A Comprehensive Visual Guide](#lacans-graph-of-desire-a-comprehensive-visual-guide)
+- [Lacan and the Möbius Strip - Topology, Psychoanalysis, and Representation](#lacan-and-the-m%C3%B6bius-strip-topology-psychoanalysis-and-representation)
+- [Lacan’s Topological Figures Beyond the Möbius - TORUS](#lacans-topological-figures-beyond-the-m%C3%B6bius-strip)
+- [Acknowledgment](#acknowledgment)
+- [Resources and References](#resources-and-references)
 - [Contributing](#contributing)
-- [Let the data flow... Ping Me !]()
-- [License](#license)
+- [Let the data flow... Ping Me !](#contact-and-support)
+- [License](LICENSE.md)
 
 <br><br>
 
@@ -1506,7 +1506,7 @@ Submit issues or pull requests via GitHub.
 
 #
 
-##### <p align="center">Copyright 2025 Mindful-AI-Assistants. Code released under the  [MIT license.](https://github.com/Mindful-AI-Assistants/lacan-psychoanalysis-math-graphs/blob/28d9178584b831679dec129fb0aa040203ce0e9e/LICENSE.md)
+##### <p align="center">Copyright 2025 Mindful-AI-Assistants. Code released under the  [MIT license.](LICENSE.md)
 
 
 
