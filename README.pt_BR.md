@@ -124,7 +124,7 @@ Ao conectar psicanálise com matemática simbólica e frameworks computacionais 
 
 - **Visualizações LaTeX/TikZ** dos principais grafos de Lacan, incluindo o Grafo do Desejo, com elementos como o sujeito barrado ($\bar{\textdollar}$), Outro ($A$) e objet petit ($a$).
 
-- **Notebooks Python/Jupyter** — simulando dinâmicas inspiradas em Lacan usando:
+- [**Notebook Python/Jupyter**](Grapgh-Code/lacan-graph.ipynb) — visualizando o grafo e ilustrando expressões simbólicas usando:
 
   - **NetworkX** — visualização de nós e arestas de grafos
   - **Matplotlib** — plotagem do vetor do desejo (curva ferradura)

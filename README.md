@@ -150,7 +150,7 @@ Jacques Lacan’s,  **Graph of Desire** (French: *graphe du désir*) is a centra
 
    - **LaTeX/TikZ visualizations** of Lacan’s key graphs, including the Graph of Desire, with elements such as the barred subject  ($\bar{\textdollar}$) , Other ($A$), and objet petit ($a$).
 
-   - **Python Jupyter Notebooks** - simulating Lacan-inspired dynamics using:
+   - [**Python Jupyter Notebook**](Grapgh-Code/lacan-graph.ipynb) - visualizing the graph and illustrating symbolic expressions using:
 
    - **NetworkX** - graph nodes and edges visualization
 
@@ -263,10 +263,10 @@ A recent study ([Heins et al., 2025](https://doi.org/10.3389/fpsyg.2025.1574650)
 
 | Path | Contents |
 | :-- | :-- |
-| `/latex/` | LaTeX/TikZ code for Lacanian graphs |
-| `/notebooks/` | Jupyter Notebooks for visualization and math |
-| `/python/` | Python scripts for simulation |
-| `/references/` | Papers and psychoanalytic bibliography |
+| [`Grapgh-Code/`](Grapgh-Code/) | Jupyter notebook for graph visualization and symbolic expressions |
+| [`Graphs-Plot/`](Graphs-Plot/) | Graph of Desire images |
+| [`Art/`](Art/) | Topological illustrations |
+| [References](#resources-and-references) | Bibliography and research links |
 
 
 <br>
@@ -1368,10 +1368,10 @@ The Borromean knot models how the Real, Symbolic, and Imaginary need to be linke
 
 | Topological Figure | ASCII/Markdown Example | Psychoanalytic Meaning |
 | :-- | :-- | :-- |
-| Möbius Strip   | `see above` | Inside/outside continuity, paradoxical subjectivity             |
-| Torus          | `see above` | Repetition, the circuit of desire around lack (object a)        |
-| Klein Bottle   | `see above` | Radical erasure of inner/outer, entwined subject/Other          |
-| Borromean Knot | `see above` | Interlocking of Real, Symbolic, Imaginary (fundamental linkage) |
+| [Möbius Strip](#lacan-and-the-m%C3%B6bius-strip-topology-psychoanalysis-and-representation) | `see above` | Inside/outside continuity, paradoxical subjectivity |
+| [Torus](#1-torus) | `see above` | Repetition, the circuit of desire around lack (object a) |
+| [Klein Bottle](#2-klein-bottle) | `see above` | Radical erasure of inner/outer, entwined subject/Other |
+| [Borromean Knot](#3-borromean-knot) | `see above` | Interlocking of Real, Symbolic, Imaginary (fundamental linkage) |
 
 
 <br>
